@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ea580c"/>
+      <stop offset="1" stop-color="#431407"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#g)"/>
+  <g fill="#ffffff" opacity="0.94">
+    <path d="M860 150 L1100 150 L1065 225 Q980 255 895 225 Z"/>
+    <ellipse cx="980" cy="150" rx="120" ry="20"/>
+  </g>
+  <g fill="#fed7aa">
+    <circle cx="925" cy="140" r="18"/>
+    <circle cx="975" cy="128" r="20"/>
+    <circle cx="1025" cy="140" r="18"/>
+  </g>
+  <text x="70" y="135" font-family="sans-serif" font-size="58" font-weight="bold" fill="#ffffff">ARA 4140 · Planner · Pet Nutrition</text>
+  <text x="72" y="195" font-family="sans-serif" font-size="30" fill="#ffedd5">Crystal core · local-first · EN/PT/ES</text>
+</svg>
